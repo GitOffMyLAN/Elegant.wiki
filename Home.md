@@ -1,3 +1,4 @@
 # How to install
-* clone the repo
+* clone repo 'git clone https://github.com/GitOffMyLAN/Linux-confing-and-install.wiki.git'
+* go to the directory `cd Linux-confing-and-install`
 * and run `bash *your os*install.sh'
